@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Império Obra</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" />
+</head>
+<body>
+
+  <div class="bg-overlay"></div>
+
+  <header class="navbar">
+    <div class="nav-container">
+      <ul class="nav-links">
+        <li><a href="#inicio">Início</a></li>
+        <li><a href="#quem-somos">Quem Somos</a></li>
+        <li><a href="#obras">Obras</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero-section">
+    <div class="logo-wrapper" id="mainLogo">
+      <img src="img/logo.png" alt="Império Obra Logo" class="hero-logo" />
+    </div>
+  </section>
+
+  <main class="content-container">
+
+    <section id="quem-somos" class="section-block">
+      <h2 class="title-black">Quem Somos</h2>
+      <p class="text-black">
+        A <strong>Império Obra</strong> é especialista em transformar projetos e sonhos em realidade. Com excelência em engenharia civil, oferecemos soluções completas com alto padrão de qualidade, segurança e pontualidade em cada etapa da construção.
+      </p>
+    </section>
+
+    <section id="obras" class="section-block">
+      <h2 class="title-black">Nossas Obras</h2>
+      
+      <div class="carousel-container">
+        <button class="carousel-btn prev" id="prevBtn">&#10094;</button>
+        
+        <div class="carousel-slide">
+          <img src="img/photo_1.jpg" alt="Obra Império Obra 1" class="carousel-img active" />
+          <img src="img/photo_2.jpg" alt="Obra Império Obra 2" class="carousel-img" />
+          <img src="img/photo_3.jpg" alt="Obra Império Obra 3" class="carousel-img" />
+          <img src="img/photo_4.jpg" alt="Obra Império Obra 4" class="carousel-img" />
+          <img src="img/photo_5.jpg" alt="Obra Império Obra 5" class="carousel-img" />
+          <img src="img/photo_6.jpg" alt="Obra Império Obra 6" class="carousel-img" />
+          <img src="img/photo_7.jpg" alt="Obra Império Obra 7" class="carousel-img" />
+          <img src="img/photo_8.jpg" alt="Obra Império Obra 8" class="carousel-img" />
+          <img src="img/photo_9.jpg" alt="Obra Império Obra 9" class="carousel-img" />
+          <img src="img/photo_10.jpg" alt="Obra Império Obra 10" class="carousel-img" />
+          <img src="img/photo_11.jpg" alt="Obra Império Obra 11" class="carousel-img" />
+          <img src="img/photo_12.jpg" alt="Obra Império Obra 12" class="carousel-img" />
+          <img src="img/photo_13.jpg" alt="Obra Império Obra 13" class="carousel-img" />
+          <img src="img/photo_14.jpg" alt="Obra Império Obra 14" class="carousel-img" />
+          <img src="img/photo_15.jpg" alt="Obra Império Obra 15" class="carousel-img" />
+        </div>
+
+        <button class="carousel-btn next" id="nextBtn">&#10095;</button>
+      </div>
+    </section>
+
+    <section id="contato" class="section-block">
+      <h2 class="title-black">Contato</h2>
+      <p class="text-black">Entre em contato direto conosco através das redes abaixo:</p>
+      
+      <div class="contact-buttons">
+        <a href="https://wa.me/seunumeroaqui" target="_blank" class="btn-contact btn-wa">
+          <i class="fab fa-whatsapp"></i> WhatsApp
+        </a>
+        <a href="https://www.instagram.com/imperio.obra" target="_blank" class="btn-contact btn-ig">
+          <i class="fab fa-instagram"></i> Instagram
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
